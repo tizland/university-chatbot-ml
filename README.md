@@ -54,14 +54,3 @@ NLP چند واحد است؟
 ## ارزیابی
 
 در این پروژه از معیار Task Success Rate برای بررسی عملکرد چت‌بات استفاده شده است.
-
-## ساختار پروژه
-
-```text
-university-chatbot-ml/
-│
-├── main.py
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
